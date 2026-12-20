@@ -138,4 +138,11 @@ bounatsa is an independent project. It is not affiliated with or endorsed by Git
 
 To build bounatsa yourself or contribute, see [CONTRIBUTING.md](CONTRIBUTING.md). To report a security problem, see [SECURITY.md](SECURITY.md).
 
+## Author
+
+Made by [Stefanos Giannakis](https://www.linkedin.com/in/stefanos-giannakls-developer/) at GOBYTE SOFTWARE LTD.
+
+- Website: [gobyte.software](https://gobyte.software)
+- LinkedIn: [GoByte Software](https://www.linkedin.com/company/gobyte-software/)
+
 Built with [Bubble Tea](https://github.com/charmbracelet/bubbletea), [Bubbles](https://github.com/charmbracelet/bubbles), [Lip Gloss](https://github.com/charmbracelet/lipgloss) and [Huh](https://github.com/charmbracelet/huh).
