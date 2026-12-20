@@ -128,20 +128,6 @@ Things worth knowing:
 
 Your checks contact whatever you point them at, as often as you say (at most once every 5 seconds). Only check services you own or are allowed to monitor. The third-party services bounatsa talks to have their own terms and rate limits, which are yours to follow; if you use it at work, check that the IP services in your config allow commercial use, or point `ip_url` and `info_url` at ones that do.
 
-## Development
-
-```sh
-go test ./...                              # unit tests and teatest UI flows
-go build -o bounatsa . && vhs demo.tape    # record docs/demo.gif again
-goreleaser release --snapshot --clean      # build release archives locally
-```
-
-To publish a release, push a version tag: `git tag v0.1.0 && git push origin v0.1.0`. The workflow in `.github/workflows/release.yml` builds the archives and attaches them to a GitHub release.
-
-The code is in five packages under `internal/`: `ip` (public address and details), `statuspage` (status pages), `checks` (HTTP, TCP and DNS checks), `config` (the YAML file) and `ui` (the Bubble Tea interface). `demo` is the made-up world behind `--demo`.
-
-To support another kind of status page, such as PagerDuty or Uptime Kuma, implement `statuspage.Adapter` and add it to `statuspage.NewAdapter`.
-
 ## License and disclaimer
 
 bounatsa is open source under the [MIT License](LICENSE). You may use, copy, modify and redistribute it, including commercially, as long as the copyright and license notice stay with it.
@@ -150,6 +136,6 @@ The software is provided "as is", without warranty of any kind, and the authors 
 
 bounatsa is an independent project. It is not affiliated with or endorsed by GitHub, Cloudflare, Atlassian or any other service it can display; their names are used only to say what is being monitored. The libraries it is built with are under the MIT and BSD licenses.
 
-To report a security problem, see [SECURITY.md](SECURITY.md).
+To build bounatsa yourself or contribute, see [CONTRIBUTING.md](CONTRIBUTING.md). To report a security problem, see [SECURITY.md](SECURITY.md).
 
 Built with [Bubble Tea](https://github.com/charmbracelet/bubbletea), [Bubbles](https://github.com/charmbracelet/bubbles), [Lip Gloss](https://github.com/charmbracelet/lipgloss) and [Huh](https://github.com/charmbracelet/huh).
